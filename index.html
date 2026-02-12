@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SkyRoute Travels</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeZoom {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+    .hero-text {
+      animation: fadeZoom 1.8s ease-out forwards;
+    }
+    .card-hover {
+      transition: transform 1.3s ease, box-shadow 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 25px rgba(190, 238, 13, 0.873);
+    }
+    .price-card {
+      transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+    .price-card:hover {
+      border-color: #9c0bea;
+      transform: translateY(-5px);
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800">
+  <header class="bg-sky-500 text-white">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">SkyRoute Travels</h1>
+      <nav class="space-x-6">
+        <a href="#" class="hover:text-orange-300 transition">Home</a>
+        <a href="#" class="hover:text-orange-300 transition">Destinations</a>
+        <a href="#" class="hover:text-orange-300 transition">Packages</a>
+        <a href="#" class="hover:text-orange-300 transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <section class="h-[80vh] bg-cover bg-center flex items-center justify-center"
+    style="background-image: url('https://www.sevenseasworldwide.com/media/cd4nbv4i/several-islands-in-the-philippines.jpg?width=1200&height=630&v=1db86c11ca0c530');">
+    <div class="bg-black bg-opacity-50 p-10 rounded-lg text-center">
+      <h2 class="hero-text text-white text-4xl md:text-5xl font-bold">
+        Explore the World With Us
+      </h2>
+      <p class="text-white mt-4 text-lg">
+        Discover unforgettable experiences across the globe
+      </p>
+    </div>
+  </section>
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Popular Destinations</h2>
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+        <div class="card-hover bg-white rounded-xl shadow-md overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" class="h-48 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-xl">Paris</h3>
+            <p class="text-gray-600 mt-2">Romantic city with iconic landmarks.</p>
+          </div>
+        </div>
+        <div class="card-hover bg-white rounded-xl shadow-md overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" class="h-48 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-xl">Bali</h3>
+            <p class="text-gray-600 mt-2">Tropical paradise with serene beaches.</p>
+          </div>
+        </div>
+       <div class="card-hover bg-white rounded-xl shadow-md overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" class="h-48 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-xl">New York</h3>
+            <p class="text-gray-600 mt-2">The city that never sleeps.</p>
+          </div>
+        </div>
+        <div class="card-hover bg-white rounded-xl shadow-md overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada" class="h-48 w-full object-cover">
+          <div class="p-4">
+            <h3 class="font-semibold text-xl">Tokyo</h3>
+            <p class="text-gray-600 mt-2">Tradition meets modern innovation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+</section>
+  <section class="py-16 bg-sky-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Travel Packages</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+        <div class="price-card bg-white border rounded-xl p-6 text-center">
+          <h3 class="text-xl font-bold">Basic</h3>
+          <p class="text-3x
